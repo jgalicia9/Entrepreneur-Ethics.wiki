@@ -7,6 +7,7 @@ When I state that the core values of the company should revolve around respect a
 In curating a board for FLUID IQ, we sought visionaries who encapsulate the spirit of innovation, leadership, and consumer-centric thinking. 
 ### Elon Musk
 The driving force behind transformative entities like Tesla and SpaceX, stands as a beacon of relentless innovation, aligning perfectly with our mission's forward-thinking approach. 
-### Jeff Bezos the mastermind behind Amazon's meteoric rise, brings unparalleled expertise in scaling ventures and tapping into consumer needs. 
+### Jeff Bezos 
+The mastermind behind Amazon's meteoric rise, brings unparalleled expertise in scaling ventures and tapping into consumer needs. 
 ### Mark Zuckerberg
 The prodigious founder of Facebook, whose profound understanding of tech-integration into daily lives and digital consumer behaviors would provide invaluable insights into FLUID IQ's trajectory. Together, these industry stalwarts form a board that promises unmatched guidance and vision for our endeavor.
