@@ -1,6 +1,12 @@
 # Item 3: Ethics Policy
 ## Core Items 
+When I state that the core values of the company should revolve around respect and fairness, I mean that the employees of the company should treat each other with kind comments, good gestures, small and friendly communication to bring a person’s mood up, and anything that make people feel respected in their workplace. And the fairness part is not treating other employees (and people) with negativity that is not deserved upon the people to retain respect and kindness in the workplace. Sustainable because I want the company to remain profitable in the long-term instead of just short-term profitability for the company to ensure the future of the company but also help and maintain the future of the employees within the company. I would also like the employees be mindful and kind to the environment. I would also like to focus on communication and transparency to ensure the problems, ideas and other constructive and helpful voices of the employees are heard not only amongst their fellow coworkers, but to even the higher ups of the company responsible for making the big, financial decisions which will resulting in improvements in the company structure and decision-making along with happy and satisfied employees. Additionally, transparency in the workplace is good for company morale since a lack of transparency decreases employee morale, experience, and engagement at work. All of this can lead to bad word of mouth leading the company to lack fewer and fewer new employees, preventing growth and profitability of the company. And to avoid that bad word of mouth and keep employees happy and engaged, it is important to have information easily accessible to the employees, encourage questions and feedback about the workspace or other aspects of the company, and promoting transparency among leaders.
+
+
 ## Board
-### JANE DOE
-### JOE DOE
-### JAN DOE
+In curating a board for FLUID IQ, we sought visionaries who encapsulate the spirit of innovation, leadership, and consumer-centric thinking. 
+### Elon Musk
+The driving force behind transformative entities like Tesla and SpaceX, stands as a beacon of relentless innovation, aligning perfectly with our mission's forward-thinking approach. 
+### Jeff Bezos the mastermind behind Amazon's meteoric rise, brings unparalleled expertise in scaling ventures and tapping into consumer needs. 
+### Mark Zuckerberg
+The prodigious founder of Facebook, whose profound understanding of tech-integration into daily lives and digital consumer behaviors would provide invaluable insights into FLUID IQ's trajectory. Together, these industry stalwarts form a board that promises unmatched guidance and vision for our endeavor.
