@@ -7,3 +7,8 @@ I want this company (Fluid IQ) to have mutual respect between the employees to t
 Pushing the limits of technology to improve people's lives, innovation is the driving force behind FLUID IQ. We are committed to reinventing commonplace things and enjoy the challenge of making them smarter and more useful. Collaboration and diversity are the cornerstones of our culture, which fosters an environment that values openness and creativity. We continually work to be on the cutting edge, maintain contact with our clients, and avoid blending into a crowded market out of concern for stagnation and obscurity. The driving principles of our business are this dual commitment to innovation and dislike of complacency, which inspires us to create goods like the smart water bottle that improves well-being through technology and a culture of unity.
 
 # C. Summary
+## These are the core values of our company:
+
+Respect and fairness
+Communication and transparency
+Sustainability
