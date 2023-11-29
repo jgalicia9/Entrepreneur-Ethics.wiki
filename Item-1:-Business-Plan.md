@@ -1,6 +1,7 @@
 # A. Company Name
 Fluid IQ
 # B. Long Term Vision Goal
+FLUID IQ is on a mission to revolutionize perceptions of hydration and its vital role in maintaining good health. In today's fast-moving world, the fundamental act of drinking water often gets overlooked. Our ambition for the coming decade is to embed FLUID IQ into the fabric of everyday life, becoming a name that's closely tied to health-centric technology. We're committed to ongoing innovation, expanding our offerings to serve a diverse audience including sports enthusiasts, young children, seniors, and various professional sectors. Our goal is to ensure universal access to advanced hydration solutions.
 ## 1. Goals
 ## 2. Idea
 ## 3. Purpose/Value/Mission & Key Questions
