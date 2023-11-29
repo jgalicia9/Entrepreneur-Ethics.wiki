@@ -1,2 +1,7 @@
 # A. Core Values
-Company
+## Company Reputation
+## Details
+# B. Motivation
+## What We Love
+## What We Fear
+# C. Summary
