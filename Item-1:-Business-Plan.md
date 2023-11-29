@@ -26,6 +26,7 @@ Fluid IQ
 ### • Collect feedback to make future innovations: Gather and examine the feedback of customers to find the three most demanded features or upgrades and then figure out a plan to make those changes to our product (smart bottle) in the next innovation of the product.
 ### • Improve product sustainability: Improve the production procedure and materials our of product (the smart water bottle) within a year to decrease product’s carbon footprint by 15%.
 ## Case Studies
-### The difference between our company (Fluid IQ) is that we will test our smart water bottle product and ensure it is reliability, functional, and in a finished state to stay in line with the initial promises of the product unlike the Theranos Inc. company and their unreliable and underdeveloped blood test machines and/or labs as documented in the 2017 case study Theranos Inc. v Arizona 2017. Link to case study here: https://scholar.google.com/scholar_case?case=3943952034160708788&q=theranos+blood&hl=en&as_sdt=200
+### Link to case study of competitor company here: https://scholar.google.com/scholar_case?case=3943952034160708788&q=theranos+blood&hl=en&as_sdt=200
 ## Differentiating from other Companies
+### The difference between our company (Fluid IQ) is that we will test our smart water bottle product and ensure it is reliability, functional, and in a finished state to stay in line with the initial promises of the product unlike the Theranos Inc. company and their unreliable and underdeveloped blood test machines and/or labs as documented in the 2017 case study Theranos Inc. v Arizona 2017. 
 # F. Slogan
