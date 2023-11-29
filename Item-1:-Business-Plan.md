@@ -41,3 +41,4 @@ Link to case study of competitor company here: https://scholar.google.com/schola
 ## Differentiating from other Companies
 The difference between our company (Fluid IQ) is that we will test our smart water bottle product and ensure it is reliability, functional, and in a finished state to stay in line with the initial promises of the product unlike the Theranos Inc. company and their unreliable and underdeveloped blood test machines and/or labs as documented in the 2017 case study Theranos Inc. v Arizona 2017. 
 # F. Slogan
+Human-fitness assistance through technological innovations!
