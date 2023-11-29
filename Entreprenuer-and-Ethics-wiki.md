@@ -1,0 +1,1 @@
+Welcome to the Entreprenuer and Ethics wiki by group 1 for the CS_230 course!
