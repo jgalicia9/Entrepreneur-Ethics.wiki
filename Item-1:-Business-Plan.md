@@ -10,6 +10,7 @@ FLUID IQ is on a mission to revolutionize perceptions of hydration and its vital
 ### Purpose/Value/Mission
 ### Key Questions
 # C. External Opportunities
+One opportunity that we are considering collaborating on is with Fitbit. Their company matches our core values in living a healthier life ([About Fitbit](https://canarywww.fitbit.com/ph/about) ). With their new Fitbit design, we integrated our designated smart water technology to read the consumer’s Hydration levels and keep them hydrated and healthy. We are also co-developing the next generation of hydro flasks that are not just sustainable but adding technology to the bottle cap to track how many times you refilled your water bottle and notify you when you should refill water to complete your hydration goals for the day. ([Our Story](https://www.hydroflask.com/our-story) ). We plan on revealing our new state-of-the-art technology at the Future Technologies Conference 2023 in San Francisco.
 # D. Teams
 ## Michael Pham
 ## Jorge Galicia
