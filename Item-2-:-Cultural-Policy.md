@@ -8,7 +8,8 @@ Pushing the limits of technology to improve people's lives, innovation is the dr
 
 # C. Summary
 ## These are the core values of our company:
+1) Respect and fairness
 
-Respect and fairness
-Communication and transparency
-Sustainability
+2) Communication and transparency
+
+3) Sustainability
