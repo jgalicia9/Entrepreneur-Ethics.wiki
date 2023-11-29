@@ -13,6 +13,18 @@ Fluid IQ
 ## Felipe Gutierrez
 # E. Strategy
 ## OKRs
+### Increase the customers usage and happiness with the Smart Water Bottle product
+### • Increase use of product: Increase use of the smart water bottle by 40% up to the next quarter of this year.
+### • Give more features: Put more apps in the smart bottle, like tracking hydration and custom goals of hydration in a few (two to be specific) months.
+### • Improve satisfaction of product: Improve the enjoyment of the smart bottle by customers in terms of the smart bottle and its features by 30% in about six months.
+### Increase marketing and sell the product internationally
+### • Market on social media: Start a social media campaign targets Young Adults, the most promising customer of the smart bottle, and have the campaign influence half a million people within three months of the start of the campaign.
+### • Get influencers to promote product: Find three or more wellness and health celebrities by the next quarter of this year to promote the smart bottle product.
+### • Secure and make sales at retailers: Acquire presence in 20 retail stores in big cities and grow sales online by 25% in the range of 6 months.
+### Increase and innovate our product to improve the customer usage of product
+### • Study and combine features: Study and combine technological features (at least two) into the smart water bottle product within the next six months. Features can include temperature control of water in the bottle or quality measurement of the water in the bottle.
+### • Collect feedback to make future innovations: Gather and examine the feedback of customers to find the three most demanded features or upgrades and then figure out a plan to make those changes to our product (smart bottle) in the next innovation of the product.
+### • Improve product sustainability: Improve the production procedure and materials our of product (the smart water bottle) within a year to decrease product’s carbon footprint by 15%.
 ## Case Studies
 ## Differentiating from other Companies
 # F. Slogan
